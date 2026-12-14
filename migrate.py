@@ -26,8 +26,8 @@ POST_TEMPLATE = """<!DOCTYPE html>
   <meta name="description" content="{slug}">
   <meta property="og:title" content="{title_esc}">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://diogo7dias.github.io/korean-gitblog/posts/{slug}.html">
-  <meta property="og:image" content="/korean-gitblog/assets/images/{img_name}">
+  <meta property="og:url" content="https://koreanblog.ddmo.dev/posts/{slug}.html">
+  <meta property="og:image" content="https://koreanblog.ddmo.dev/assets/images/{img_name}">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
