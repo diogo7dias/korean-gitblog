@@ -1,5 +1,5 @@
 (function () {
-  // Fixed deploy base: https://diogo7dias.github.io/korean-gitblog/
+  // Fixed deploy base: https://koreanblog.ddmo.dev/
   // Resolve relative to current page so it also works in local file:// preview.
   function getBlogBase() {
     // The nav already carries a correct relative link to the blog index on
